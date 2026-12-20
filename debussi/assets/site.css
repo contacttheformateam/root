@@ -1,0 +1,134 @@
+/* DEBUSSI pages: shared styles. Fonts are self-hosted at /fonts/ (same files as the Branco Labs pages). */
+@font-face{font-family:"Archivo";font-style:normal;font-weight:500;font-display:swap;src:url("/fonts/archivo-500.woff2") format("woff2")}
+@font-face{font-family:"Archivo";font-style:normal;font-weight:700;font-display:swap;src:url("/fonts/archivo-700.woff2") format("woff2")}
+@font-face{font-family:"Karla";font-style:normal;font-weight:400;font-display:swap;src:url("/fonts/karla-400.woff2") format("woff2")}
+@font-face{font-family:"Karla";font-style:normal;font-weight:500;font-display:swap;src:url("/fonts/karla-500.woff2") format("woff2")}
+@font-face{font-family:"Karla";font-style:normal;font-weight:700;font-display:swap;src:url("/fonts/karla-700.woff2") format("woff2")}
+@font-face{font-family:"JetBrains Mono";font-style:normal;font-weight:400;font-display:swap;src:url("/fonts/jetbrains-mono-400.woff2") format("woff2")}
+@font-face{font-family:"JetBrains Mono";font-style:normal;font-weight:500;font-display:swap;src:url("/fonts/jetbrains-mono-500.woff2") format("woff2")}
+
+/* Colours match the app (Theme.swift) */
+:root{
+  --bg:#0F0F11;
+  --surface:#161618;
+  --surface-high:#2A2A2C;
+  --ink:#E5E1E4;
+  --muted:#CAC4D4;
+  --faint:#948E9D;
+  --rule:#494552;
+  --accent:#CEBDFF;
+  --accent-strong:#A78BFA;
+  --measure:44rem;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  background-color:var(--bg);
+  background-image:
+    repeating-linear-gradient(to right, rgba(229,225,228,.025) 0 1px, transparent 1px 40px),
+    repeating-linear-gradient(to bottom, rgba(229,225,228,.025) 0 1px, transparent 1px 40px);
+  color:var(--ink);
+  font-family:"Karla",system-ui,sans-serif;
+  font-size:17px;
+  line-height:1.65;
+}
+.wrap{max-width:var(--measure);margin:0 auto;padding:clamp(2.5rem,8vw,5rem) 1.5rem 7rem}
+a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:3px;overflow-wrap:break-word}
+a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px}
+
+/* Top bar */
+.top{display:flex;align-items:center;justify-content:space-between;gap:1rem;margin-bottom:3rem}
+.brand{display:flex;align-items:center;gap:.75rem;color:var(--ink);text-decoration:none}
+.brand img{width:40px;height:40px;border-radius:22.5%;border:1px solid var(--rule)}
+.brand span{font-family:"Archivo",sans-serif;font-weight:700;letter-spacing:.08em;font-size:.95rem}
+.eyebrow,.label{
+  font-family:"JetBrains Mono",monospace;font-size:.72rem;letter-spacing:.14em;
+  text-transform:uppercase;color:var(--faint);margin:0 0 1rem;
+}
+
+/* Type */
+h1{
+  font-family:"Archivo",sans-serif;font-weight:700;
+  font-size:clamp(2.4rem,9vw,4.2rem);line-height:.98;
+  letter-spacing:-.035em;margin:0 0 1.5rem;
+}
+h1 em{font-style:normal;color:var(--accent)}
+h2{font-family:"Archivo",sans-serif;font-weight:700;font-size:1.45rem;letter-spacing:-.02em;line-height:1.2;margin:0 0 1rem}
+h3{font-family:"Archivo",sans-serif;font-weight:500;font-size:1.05rem;margin:1.75rem 0 .5rem}
+p{margin:0 0 1rem}
+.lead{font-size:1.18rem;color:var(--muted);max-width:36rem;margin:0 0 2rem}
+section{margin-top:4.5rem}
+hr{border:0;border-top:1px solid var(--rule);margin:4rem 0}
+
+/* App Store button */
+.cta{display:flex;flex-wrap:wrap;align-items:center;gap:1rem 1.5rem;margin:0 0 1rem}
+.store{
+  display:inline-flex;align-items:center;gap:.6rem;
+  background:var(--ink);color:var(--bg);text-decoration:none;
+  font-family:"Archivo",sans-serif;font-weight:700;font-size:1rem;
+  padding:.85rem 1.35rem;border-radius:999px;
+}
+.store:hover{background:#fff}
+.store svg{width:18px;height:18px;flex:0 0 auto}
+.note{font-family:"JetBrains Mono",monospace;font-size:.72rem;letter-spacing:.06em;color:var(--faint)}
+
+/* Before / after player */
+.listen{background:var(--surface);border:1px solid var(--rule);border-radius:14px;padding:1.25rem;margin:0 0 1rem}
+.listen[hidden]{display:none}
+.tracks{display:grid;grid-template-columns:1fr 1fr;gap:.75rem}
+.track{
+  display:flex;align-items:center;gap:.85rem;width:100%;
+  background:var(--surface-high);color:var(--ink);border:1px solid var(--rule);border-radius:10px;
+  padding:.9rem 1rem;font:inherit;text-align:left;cursor:pointer;
+}
+.track[aria-pressed="true"]{border-color:var(--accent);box-shadow:0 0 0 1px var(--accent) inset}
+.track .icon{width:34px;height:34px;border-radius:50%;background:var(--bg);display:grid;place-items:center;flex:0 0 auto;color:var(--accent)}
+.track strong{display:block;font-family:"Archivo",sans-serif;font-size:.98rem}
+.track small{display:block;font-family:"JetBrains Mono",monospace;font-size:.68rem;color:var(--faint);letter-spacing:.04em}
+.listen .caption{margin:.9rem 0 0;font-size:.9rem;color:var(--faint)}
+
+/* Steps, features, FAQ */
+.steps{list-style:none;padding:0;margin:0;counter-reset:s;display:grid;gap:.75rem}
+.steps li{
+  counter-increment:s;background:var(--surface);border:1px solid var(--rule);border-radius:12px;
+  padding:1rem 1.1rem 1rem 3.4rem;position:relative;margin:0;
+}
+.steps li::before{
+  content:counter(s);position:absolute;left:1.1rem;top:1rem;
+  font-family:"JetBrains Mono",monospace;color:var(--accent);font-size:.9rem;
+}
+.features{display:grid;grid-template-columns:1fr 1fr;gap:.75rem;margin:0;padding:0;list-style:none}
+.features li{background:var(--surface);border:1px solid var(--rule);border-radius:12px;padding:1rem 1.1rem;margin:0}
+.features strong{display:block;font-family:"Archivo",sans-serif;margin-bottom:.2rem}
+.features span{color:var(--muted);font-size:.95rem}
+.pro{border:1px solid var(--accent-strong);border-radius:14px;padding:1.4rem;background:linear-gradient(180deg,rgba(167,139,250,.08),transparent)}
+.pro ul{margin:.5rem 0 1rem;padding-left:1.1rem}
+.pro li{margin-bottom:.35rem}
+details{border-top:1px solid var(--rule);padding:.9rem 0}
+details:last-of-type{border-bottom:1px solid var(--rule)}
+summary{cursor:pointer;font-family:"Archivo",sans-serif;font-weight:500;font-size:1.02rem}
+details p{margin:.75rem 0 0;color:var(--muted)}
+
+/* Sticky mobile bar */
+.sticky{
+  position:fixed;left:0;right:0;bottom:0;z-index:10;
+  display:none;align-items:center;justify-content:space-between;gap:1rem;
+  padding:.75rem 1rem calc(.75rem + env(safe-area-inset-bottom));
+  background:rgba(15,15,17,.92);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);
+  border-top:1px solid var(--rule);
+}
+.sticky .brand img{width:32px;height:32px}
+.sticky .store{padding:.6rem 1.1rem;font-size:.92rem}
+
+footer{
+  margin-top:5rem;padding-top:1.5rem;border-top:1px solid var(--rule);
+  font-family:"JetBrains Mono",monospace;font-size:.72rem;color:var(--faint);
+  display:flex;flex-wrap:wrap;gap:.5rem 2rem;letter-spacing:.04em;
+}
+footer a{color:var(--faint)}
+
+@media (max-width:640px){
+  .tracks,.features{grid-template-columns:1fr}
+  .sticky{display:flex}
+}
