@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Branco Labs Ltd</title>
-<meta name="description" content="Branco Labs Ltd is a software publisher registered in England and Wales, developing mobile applications for iOS.">
-<meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex">
+<title>Branco Labs Ltd - makers of DEBUSSI</title>
+<meta name="description" content="Branco Labs Ltd is a software publisher registered in England and Wales. We make DEBUSSI, the slowed + reverb app for iPhone.">
+<link rel="canonical" href="https://brancolabsltd.com/">
 <style>
   /* Self-hosted fonts — no third-party requests. Files live at /fonts/ */
   @font-face{
@@ -69,7 +69,8 @@
   h1 .ltd{display:block;font-size:.3em;letter-spacing:.02em;color:var(--muted);margin-top:1rem;font-weight:500}
   .lead{font-size:1.15rem;max-width:34rem;margin:0 0 2.75rem}
 
-  /* App icon — square, iOS corner radius */
+  /* App icons — square, iOS corner radius */
+  .apps{display:grid;gap:2rem;margin:0}
   .app{display:flex;align-items:center;gap:1.5rem;margin:0}
   .app img{
     display:block;width:132px;height:132px;
@@ -88,6 +89,11 @@
     font-size:1.35rem;letter-spacing:-.02em;text-transform:none;color:var(--ink);
     margin-bottom:.35rem;
   }
+  .app figcaption .desc{
+    display:block;font-family:"Karla",system-ui,sans-serif;font-size:1rem;
+    letter-spacing:0;text-transform:none;color:var(--ink);margin:.1rem 0 .5rem;
+  }
+  .app figcaption a{text-transform:none;letter-spacing:.04em}
 
   hr{border:0;border-top:1px solid var(--rule);margin:3.5rem 0}
   h2{
@@ -136,13 +142,23 @@
 
   <h1>Branco Labs<span class="ltd">Limited</span></h1>
 
-  <p class="lead">We design and publish mobile applications. Our first app, <strong>Forma: Music Lab</strong>, is in development and will launch on the App Store soon.</p>
+  <p class="lead">We design and publish mobile applications for iOS.</p>
 
-  <!-- Save your app icon as forma-icon.png in the same folder as this file (1024×1024 works well) -->
-  <figure class="app">
-    <img src="forma-icon.png" alt="Forma: Music Lab app icon">
-    <figcaption><strong>Forma: Music Lab</strong>Coming soon to iOS</figcaption>
-  </figure>
+  <div class="apps">
+    <figure class="app">
+      <a href="/debussi/"><img src="/debussi/assets/icon.png" alt="DEBUSSI app icon"></a>
+      <figcaption>
+        <strong><a href="/debussi/" style="color:inherit;text-decoration:none">DEBUSSI: Slow, Reverb, Reverse</a></strong>
+        <span class="desc">The slowed + reverb app for iPhone.</span>
+        Available on the App Store &middot; <a href="/debussi/">Learn more</a>
+      </figcaption>
+    </figure>
+
+    <figure class="app">
+      <img src="forma-icon.png" alt="Forma: Music Lab app icon">
+      <figcaption><strong>Forma: Music Lab</strong>In development</figcaption>
+    </figure>
+  </div>
 
   <hr>
 
@@ -166,6 +182,7 @@
 
   <footer>
     <span>&copy; 2026 Branco Labs Ltd</span>
+    <a href="/debussi/">DEBUSSI</a>
     <a href="/forma/privacy.html">Forma privacy policy</a>
     <a href="/debussi/privacy.html">DEBUSSI privacy policy</a>
   </footer>
