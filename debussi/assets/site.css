@@ -132,3 +132,34 @@ footer a{color:var(--faint)}
   .tracks,.features{grid-template-columns:1fr}
   .sticky{display:flex}
 }
+
+/* Articles (guides and comparisons) */
+.crumbs{font-family:"JetBrains Mono",monospace;font-size:.72rem;letter-spacing:.06em;color:var(--faint);margin:0 0 1.5rem}
+.crumbs a{color:var(--faint)}
+.article h1{font-size:clamp(2.1rem,7vw,3.2rem)}
+.article h2{margin-top:3.5rem}
+.article h3{font-size:1.15rem;margin-top:2.25rem}
+.article ul{padding-left:1.15rem}
+.article ul li,.article ol:not(.steps) li{margin-bottom:.4rem}
+.meta{font-family:"JetBrains Mono",monospace;font-size:.72rem;color:var(--faint);letter-spacing:.04em;margin:0 0 2rem}
+.disclose{background:var(--surface);border:1px solid var(--rule);border-radius:10px;padding:.9rem 1.1rem;font-size:.92rem;color:var(--muted)}
+.table-wrap{overflow-x:auto;margin:1.5rem 0;border:1px solid var(--rule);border-radius:12px}
+table{border-collapse:collapse;width:100%;min-width:640px;font-size:.88rem}
+th,td{text-align:left;padding:.7rem .8rem;border-bottom:1px solid var(--rule);vertical-align:top}
+th{font-family:"JetBrains Mono",monospace;font-size:.68rem;letter-spacing:.08em;text-transform:uppercase;color:var(--faint);background:var(--surface);font-weight:500}
+tr:last-child td{border-bottom:0}
+td strong{font-family:"Archivo",sans-serif}
+.pick{background:var(--surface);border:1px solid var(--rule);border-radius:14px;padding:1.2rem 1.3rem;margin:1rem 0}
+.pick.ours{border-color:var(--accent-strong)}
+.pick h3{margin:0 0 .25rem}
+.pick .best{font-family:"JetBrains Mono",monospace;font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin:0 0 .75rem}
+.pick dl{display:grid;grid-template-columns:7.5rem 1fr;gap:.3rem .75rem;margin:.75rem 0 0;font-size:.92rem}
+.pick dt{color:var(--faint);font-family:"JetBrains Mono",monospace;font-size:.7rem;letter-spacing:.06em;text-transform:uppercase;padding-top:.2rem}
+.pick dd{margin:0;color:var(--muted)}
+.related{display:grid;gap:.75rem;margin-top:1rem}
+.related a{display:block;background:var(--surface);border:1px solid var(--rule);border-radius:12px;padding:1rem 1.1rem;color:var(--ink);text-decoration:none;font-family:"Archivo",sans-serif}
+.related a:hover{border-color:var(--accent)}
+.shot{margin:2rem auto;max-width:300px;text-align:center}
+.shot img{display:block;width:100%;height:auto;border-radius:18px;border:1px solid var(--rule)}
+.shot figcaption{font-family:"JetBrains Mono",monospace;font-size:.7rem;letter-spacing:.06em;color:var(--faint);margin-top:.6rem}
+.article ol:not(.steps){padding-left:1.25rem}
